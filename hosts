@@ -1,0 +1,7 @@
+
+[webserver]
+webserver-Hussein ansible_host=18.185.80.165 ansible_user=ubuntu ansible_ssh_private_key_file=./Hussein-key2.pem ansible_python_interpreter=/usr/bin/python3
+
+
+[loadbalancer]
+loadbalancer-Hussein ansible_host=3.124.218.114 ansible_user=ubuntu ansible_ssh_private_key_file=./Hussein-key2.pem  ansible_python_interpreter=/usr/bin/python3
